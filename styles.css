@@ -260,6 +260,15 @@ body{
   background: url("assets/wallpaper/background.jpg") center/cover no-repeat;
 }
 
+.dragging > img{
+  position: absolute;
+  display: block;
+  width: 120px;
+  height: auto;
+  top: 110px;
+  left: 140px;
+}
+
 .contact__img{
   display: flex;
   align-items: center;
